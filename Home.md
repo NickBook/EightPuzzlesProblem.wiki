@@ -1,0 +1,18 @@
+Welcome to the EightPuzzlesProblem wiki!
+
+
+Getting Started:
+1. Download - https://code.visualstudio.com/download
+2. Install python plugin
+    - Click button on left toolbar that looks like a CPU
+    - Search for python and install/restart VSCode
+3. Clone GitHub repo
+4. In VSCode, 'open folder' --> select the folder of the GitHub repo
+5. Open one of the .py files
+    - Make sure that at the bottom left of the bottom ribbon the python executable is set to 'Python 3.6.4 32-bit  ('venv':venv)
+    - If the above isn't true, click there (next to the refresh at bottom) and notice the top search bar open. The venv python executable should be there. 
+6. To run GUI, open main_window.py and find the debug panel on the left toolbar.
+    - Click the green play button in the debug tab and wait for the program to launch
+7. To run CONSOLE, open desired algorithm (e.x. A_Star.py)
+    - Make sure that at the bottom of the script, the testing lines are uncommented
+    - Click the green play button in the debug tab
