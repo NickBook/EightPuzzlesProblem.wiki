@@ -1,7 +1,11 @@
 Welcome to the EightPuzzlesProblem wiki!
 
+Getting Started (lab computers in Ullrich):
+1. Clone repo
+2. open main_window.py in Spyder (pre-installed python interpreter on all Ullrich lab computers)
+3. Click green play button in top ribbon bar
 
-Getting Started:
+Getting Started (personal computers):
 1. Download - https://code.visualstudio.com/download
 2. Install python plugin
     - Click button on left toolbar that looks like a CPU
