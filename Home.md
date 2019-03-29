@@ -4,6 +4,9 @@ Getting Started (lab computers in Ullrich):
 1. Clone repo
 2. open main_window.py in Spyder (pre-installed python interpreter on all Ullrich lab computers)
 3. Click green play button in top ribbon bar
+4. To launch GUI, open the main_window.py script and press the green play button in top ribbon bar.
+5. To test individual algorithms on the command line interface, open the specified algorithm and uncomment the two
+   lines at the bottom of the page.
 
 Getting Started (personal computers):
 1. Download - https://code.visualstudio.com/download
